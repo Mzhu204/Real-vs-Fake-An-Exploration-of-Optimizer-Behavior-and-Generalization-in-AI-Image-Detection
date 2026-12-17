@@ -2,11 +2,13 @@
 The rampant rise of generative models has degraded trust in all forms of digital media and has led to incredible amounts of fraud and misinformation. However, methods of detection of inauthentic media are still being developed. I used this project as a way to learn more about the AI image detection through an optimization lens.
 
 ## Key Findings
-![Batch Size & Sharpness](results_plots_and_csvs/plots/1_step_size_stability.png)
+![Batch Size & Sharpness](results_plots_and_csvs/plots/5_roc_and_pr_curves.png)
 1. **In-Distribution Parity, Divergent Dynamics (Part 1):** Across all five optimizers (**SGD, SGD + Momentum, SGD + NAG, RMSprop, and Adam**) on Midjourney vs. Real classification, final test performance is nearly identical (**AUROC: 0.888–0.905**, **AUPRC: 0.888–0.901**). However, training loss trajectories split sharply between SGD-family and adaptive optimizers—plain SGD with a large learning rate hits a loss plateau ("noise ball") and gets kicked out of flat basins.
-2. **Sharp OOD Generalization Drop Across Generators (Part 2):** Models trained on Midjourney vs. Real achieve **83–85% accuracy** in-distribution, transfer moderately to diffusion peers like **SD1.5 (71–74%)** and **Wukong (64–67%)**, and collapse near random chance on structurally different generators like **BigGAN (~49–50%)** and **VQDM (~49–53%)**.
-3. **The "Adam Reversal" on Batch Size & Sharpness (Part 3):** Contrary to the classical large-batch sharpness hypothesis (Keskar et al., 2017), **larger Adam batches converge to flatter minima** while **smaller Adam batches converge to sharper minima**, with minimal impact on test accuracy. Furthermore, Hessian trace sharpness does not strongly predict the generalization gap for either SGD with Momentum ($r = -0.24, p = 0.450$) or Adam ($r = -0.52, p = 0.086$).
-
+![Batch Size & Sharpness](results_plots_and_csvs/plots/1_step_size_stability.png) 
+3. **Sharp OOD Generalization Drop Across Generators (Part 2):** Models trained on Midjourney vs. Real achieve **83–85% accuracy** in-distribution, transfer moderately to diffusion peers like **SD1.5 (71–74%)** and **Wukong (64–67%)**, and collapse near random chance on structurally different generators like **BigGAN (~49–50%)** and **VQDM (~49–53%)**.
+![Batch Size & Sharpness](results_plots_and_csvs/plots_generalization/gen_1_heatmap_acc_auroc.png)
+5. **The "Adam Reversal" on Batch Size & Sharpness (Part 3):** Contrary to the classical large-batch sharpness hypothesis (Keskar et al., 2017), **larger Adam batches converge to flatter minima** while **smaller Adam batches converge to sharper minima**, with minimal impact on test accuracy. Furthermore, Hessian trace sharpness does not strongly predict the generalization gap for either SGD with Momentum ($r = -0.24, p = 0.450$) or Adam ($r = -0.52, p = 0.086$).
+![Batch Size & Sharpness](results_plots_and_csvs/plots_batch_ablation/batch_1_metrics_vs_batch_size.png)
 ---
 
 ## Experimental Setup
