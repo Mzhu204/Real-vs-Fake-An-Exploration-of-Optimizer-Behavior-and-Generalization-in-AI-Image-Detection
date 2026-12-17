@@ -1,0 +1,2 @@
+# Real-vs-Fake-An-Exploration-of-Optimizer-Behavior-and-Generalization-in-AI-Image-Detection
+The rampant rise of generative models has degraded trust in all forms of digital media and has led to incredible amounts of fraud and misinformation. However, methods of detection of inauthentic media are still being developed. I used this project as a way to learn more about the AI image detection through an optimization lens.
