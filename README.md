@@ -37,7 +37,7 @@ $$\theta_t = \theta_{t-1} - \alpha \frac{\hat{m}_t}{\sqrt{\hat{v}_t} + \epsilon}
 * In contrast, unpreconditioned **SGD** uses mini-batch noise directly to escape sharp minima.
 
 ## Local Setup:
-git clone [https://github.com/Mzhu204/An-Exploration-of-Optimizer-Behavior-and-Generalization-in-AI-Image-Detection.git](https://github.com/YOUR_USERNAME/YOUR_REPO.git)
+git clone [https://github.com/Mzhu204/Real-vs-Fake-An-Exploration-of-Optimizer-Behavior-and-Generalization-in-AI-Image-Detection.git](https://github.com/YOUR_USERNAME/YOUR_REPO.git)
 cd YOUR_REPO
 pip install -r requirements.txt
 python -m src.train_optim_study
@@ -46,7 +46,7 @@ python -m src.train_optim_study
 
 ## On Google Colab:
 Pytorch and standard scientific libraries are pre-installed with CUDA on Colab, so only datasets is needed:
-!git clone [https://github.com/Mzhu204/An-Exploration-of-Optimizer-Behavior-and-Generalization-in-AI-Image-Detection.git](https://github.com/YOUR_USERNAME/YOUR_REPO.git)
+!git clone [https://github.com/Mzhu204/Real-vs-Fake-An-Exploration-of-Optimizer-Behavior-and-Generalization-in-AI-Image-Detection.git](https://github.com/YOUR_USERNAME/YOUR_REPO.git)
 %cd YOUR_REPO
 !pip install -q datasets
 !python -m src.train_optim_study
